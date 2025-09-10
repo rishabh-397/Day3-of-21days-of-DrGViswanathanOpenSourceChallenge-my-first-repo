@@ -1,1 +1,5 @@
+ HEAD
 "Hello from main Branch" 
+
+Hello from Feature Branch
+ 570ac91 (Update file.txt in feature branch)
